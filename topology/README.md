@@ -831,6 +831,25 @@ perception, input intent and effect, training-to-action custody, design and
 certification chronology, correction, implementation, causal weight, and
 control effect remain incomplete.
 
+`evidence/records/SF-0035-united-airlines-flight-232-fan-disk-hydraulic-control-and-survivability-boundaries.md`
+adds a bounded United 232 public-source record. It keeps manufacture and
+metallurgical defect, maintenance inspection and crack detection, fan-disk
+failure, hydraulic-system protection, flight-control loss, differential-
+thrust response, landing and breakup, standing, survivability, design and
+certification, and oversight distinct. Complete manufacture and inspection
+custody, emergency chronology, correction, implementation, causal weight, and
+verified control effect remain incomplete.
+
+`SF-COMP-AMERICAN587-UNITED232-AIRCRAFT-CONTROL-LOSS-BOUNDARY.md` preserves a
+bounded comparison between American 587's wake encounter, pilot input, rudder-
+system response, aerodynamic-load buildup, vertical-stabilizer separation,
+and control loss and United 232's metallurgical defect, missed crack,
+fan-disk failure, three-system hydraulic loss, differential-thrust response,
+and landing loss of control. Input, inspection, physical failure, aircraft-
+system response, crew action, standing, survivability, design, certification,
+and oversight remain distinct; no recurrence, shared authority, or one
+aircraft-control-loss mechanism is accepted.
+
 `SF-COMP-ALASKA261-VALUJET592-MAINTENANCE-OPERATION-OVERSIGHT-BOUNDARY.md`
 preserves a bounded comparison between Alaska 261's in-service lubrication,
 interval, inspection, wear, trim-system failure, and crew recovery path and

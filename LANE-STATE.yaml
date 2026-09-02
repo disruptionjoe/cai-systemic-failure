@@ -1,35 +1,35 @@
 schema_version: "2.0"
 owner_id: cai-systemic-failure
 rule_ref: system/runtime/flows/derive-lane-health.md
-updated_at: "2026-09-02T14:03:11-05:00"
-run_ref: RUN-20260902-190311-cai-systemic-failure-prepared-progress
-bottom_line: "The American 587 trace preserves the wake-input-load-separation path while both terminal slots advance."
+updated_at: "2026-09-02T15:04:28-05:00"
+run_ref: RUN-20260902-200428-cai-systemic-failure-prepared-progress
+bottom_line: "The United 232 record and American 587 comparison preserve separate control-loss paths while both terminal slots advance."
 decision_default: "Keep the candidate provisional; no Joe action needed."
 needs_joe: false
 lanes:
   - lane_id: "1"
     work_status: moving
-    last_movement: "Published the bounded American 587 wake-to-stabilizer trace and replenished both terminal slots."
-    movement_ref: "topology/SF-AMERICAN587-WAKE-RUDDER-STABILIZER-PARTIAL-TRACE-0001.md; ROADMAP.md"
+    last_movement: "Published the bounded United 232 record and American 587 / United 232 comparison, then replenished both terminal slots."
+    movement_ref: "evidence/records/SF-0035-united-airlines-flight-232-fan-disk-hydraulic-control-and-survivability-boundaries.md; topology/SF-COMP-AMERICAN587-UNITED232-AIRCRAFT-CONTROL-LOSS-BOUNDARY.md; ROADMAP.md"
     steering_attention: watch
-    steering_prompt: "Test the American 587 / United 232 control-loss boundary and give the United 232 opening its compact final repair."
+    steering_prompt: "Test the United 232 / Alaska 261 inspection boundary and open the bounded TWA Flight 800 record."
     steering_ref: "ROADMAP.md"
     light: green
-    reason_code: american587_wake_rudder_stabilizer_trace_preserved
-    evidence_ref: "topology/SF-AMERICAN587-WAKE-RUDDER-STABILIZER-PARTIAL-TRACE-0001.md; ROADMAP.md"
-    summary: "The trace preserves wake, input, system response, aerodynamic load, structural separation, standing, and consequence without accepting recurrence."
-    evaluated_at: "2026-09-02T14:03:11-05:00"
-    run_ref: RUN-20260902-190311-cai-systemic-failure-prepared-progress
+    reason_code: united232_record_and_control_loss_boundary_preserved
+    evidence_ref: "evidence/records/SF-0035-united-airlines-flight-232-fan-disk-hydraulic-control-and-survivability-boundaries.md; topology/SF-COMP-AMERICAN587-UNITED232-AIRCRAFT-CONTROL-LOSS-BOUNDARY.md; ROADMAP.md"
+    summary: "The record and comparison preserve manufacturing, inspection, hydraulic, pilot-input, structural, standing, and survivability distinctions without accepting recurrence."
+    evaluated_at: "2026-09-02T15:04:28-05:00"
+    run_ref: RUN-20260902-200428-cai-systemic-failure-prepared-progress
     objective: "Turn credible evidence and contradiction into source-preserving models and answerable inquiries."
-    progress_delta: "Closed Roadmap 169, published one bounded partial trace, reconciled owner state and the topology index, installed a comparison successor in slot A, and installed one compact final United 232 repair in slot B."
+    progress_delta: "Closed Roadmap 171-172, published one bounded record and one comparison, reconciled owner state and indexes, and installed materially different successors in both slots."
     scope_position: "schema candidate: 5 positives, 7 non-synthetic false-positive absorbers, source, counterevidence-quality, source-revision-lineage, correction-route-authority, explicit stop-condition, composite-evidence coherence, intra-packet contradiction, temporal coherence, decision-time review authority, observation-route chronology, validation-burden timing, annotation-lineage, mixed, and false-negative pressures; comparison controls remain explicit"
     trend_24h: up
     confidence: high
-    recommendation: "Keep the schema provisional; test the two prepared aircraft-control-loss boundaries without creating receiver work."
+    recommendation: "Keep the schema provisional; test the prepared inspection boundary and TWA 800 opening without creating receiver work."
     findings:
-      - "AAR-04/04 supports a bounded event-local relation from the second wake encounter through alternating rudder inputs, load buildup, vertical-stabilizer separation, aircraft response, standing, and consequence."
-      - "The trace establishes no recurrence, shared mechanism or authority, schema pressure, remedy, acceptance, receiver work, health causation, liability, or external action."
-      - "Both terminal slots advance: slot A to a bounded comparison and slot B to one compact final United 232 repair."
+      - "AAR-90/06 supports a bounded event-local relation from a manufacturing defect and missed crack through fan-disk failure, hydraulic loss, limited differential-thrust control, landing, breakup, standing, and survivability."
+      - "The American 587 / United 232 comparison establishes no recurrence, shared mechanism or authority, schema pressure, remedy, acceptance, receiver work, health causation, liability, or external action."
+      - "Both terminal slots advance: slot A to a United 232 / Alaska 261 inspection comparison and slot B to a bounded TWA Flight 800 opening."
     options:
       - id: A
         label: "Stay provisional"

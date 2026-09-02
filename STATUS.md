@@ -136,10 +136,17 @@ trace now preserves the event-local relation from the second wake encounter
 through alternating rudder inputs, rudder-system response, sideslip and load
 buildup, vertical-stabilizer separation, aircraft response, training and
 design context, standing, and consequence while keeping cue, intent, custody,
-chronology, correction, causal weight, and control effect incomplete. Slot A
-now tests the bounded American 587 / United 232 aircraft-control-loss boundary;
-slot B gives the United 232 opening one compact final repair after its first
-attempt returned zero response bytes at the generation limit.
+chronology, correction, causal weight, and control effect incomplete. Bounded
+United Airlines Flight 232 record `SF-0035` now separates fan-disk manufacture
+and defect, maintenance inspection, uncontained failure, three-system
+hydraulic loss, flight-control loss, differential-thrust response, landing and
+breakup, standing, survivability, design and certification, and oversight. A
+bounded American 587 / United 232 comparison preserves distinct wake-input-
+load-separation and defect-inspection-fan-disk-hydraulic-loss paths without
+accepting recurrence or one aircraft-control-loss mechanism. Slot A now tests
+the United 232 / Alaska 261 inspection-to-control-loss boundary; slot B opens
+one bounded TWA Flight 800 fuel-tank, wiring, flammability, design, and
+certification record.
 The two Mac LaunchAgents remain active. Prompt hashes are receipt metadata only
 and do not grant, deny, or continue eligibility.
 

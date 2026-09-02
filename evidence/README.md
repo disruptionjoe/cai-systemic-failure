@@ -194,3 +194,10 @@ research material is rejected and routed to a separately authorized secure owner
   certification, affected standing, and consequence distinct while making no
   recurrence, health-causation, blame beyond NTSB findings, remedy, liability,
   or schema claim.
+- `records/SF-0035-united-airlines-flight-232-fan-disk-hydraulic-control-and-survivability-boundaries.md`
+  - bounded NTSB-source synthesis that keeps fan-disk manufacture and defect,
+  maintenance inspection and crack detection, uncontained engine failure,
+  three-system hydraulic loss, flight-control loss, differential-thrust
+  response, landing and breakup, standing, survivability, design and
+  certification, and oversight distinct while making no recurrence, health-
+  causation, blame beyond NTSB findings, remedy, liability, or schema claim.

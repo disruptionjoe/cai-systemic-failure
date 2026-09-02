@@ -739,19 +739,32 @@
      distinct from wake encounter, pilot input, rudder-system response,
      aerodynamic loading, and structural separation
      (`SF-COMP-ALASKA261-AMERICAN587-AIRCRAFT-CONTROL-LOSS-BOUNDARY`).
-171. Prepared only: open one bounded NTSB-grounded United Airlines Flight 232
+171. Done: open one bounded NTSB-grounded United Airlines Flight 232
      record that separates fan-disk manufacture and defect, maintenance
      inspection and crack detection, uncontained engine failure, loss of three
      hydraulic systems, flight-control loss, differential-thrust response,
      emergency coordination, landing and breakup, standing, survivability,
      design and certification, and oversight without creating one manufacture,
      inspection, hydraulic, flight-control, crew-response, airport-response,
-     design, certification, airline, manufacturer, or regulatory mechanism.
-172. Prepared only: compare American Airlines Flight 587 and United Airlines
+     design, certification, airline, manufacturer, or regulatory mechanism
+     (`SF-0035`).
+172. Done: compare American Airlines Flight 587 and United Airlines
      Flight 232 only at the bounded aircraft-control-loss level while keeping
      wake encounter, pilot input, rudder-system response, aerodynamic loading,
      and structural separation distinct from fan-disk manufacture, inspection,
-     engine failure, hydraulic loss, and differential-thrust response.
+     engine failure, hydraulic loss, and differential-thrust response
+     (`SF-COMP-AMERICAN587-UNITED232-AIRCRAFT-CONTROL-LOSS-BOUNDARY`).
+173. Prepared only: compare United Airlines Flight 232 and Alaska Airlines
+     Flight 261 at the bounded inspection-to-control-loss level while keeping
+     fan-disk manufacture, crack detection, uncontained failure, hydraulic
+     loss, and differential thrust distinct from lubrication, interval,
+     end-play inspection, thread wear, trim-system failure, and pitch control.
+174. Prepared only: open one bounded NTSB-grounded TWA Flight 800 record that
+     separates center-wing fuel-tank state, heat and flammability, ignition-
+     source uncertainty, fuel-quantity-indication-system wiring, explosion,
+     breakup, design and certification assumptions, standing, and consequence
+     without creating one fuel-tank, electrical, wiring, thermal, ignition,
+     design, certification, airline, manufacturer, or regulatory mechanism.
 
 Do not create an empty ontology, universal taxonomy, intervention program, or
 field-research pathway merely to make the repository appear mature.
